@@ -22,21 +22,13 @@ An institution can satisfy its reporting requirements, achieve its performance t
 This creates several interconnected problems:
 
 1. **Goodhart's Law:** When measurements become targets, participants acquire incentives to optimize the measurements rather than the underlying objectives.
-
 2. **Performative institutional behavior:** Organizations can become better at appearing effective than at producing meaningful results.
-
 3. **Metric manipulation:** Participants can exploit weaknesses in measurement systems to improve reported performance without proportionately improving actual outcomes.
-
 4. **Institutional self-preservation:** Organizations may develop incentives to protect their reputation, authority, funding, or continued existence even when acknowledging deficiencies or correcting failures would better serve their stated objectives.
-
 5. **Measurement capture:** The entities responsible for defining success may also have an interest in controlling how success is measured and reported.
-
 6. **Auditor capture and collusion:** Verification mechanisms can become compromised through conflicts of interest, organizational dependence, coordination, or shared incentives.
-
 7. **False accountability:** Imperfect detection can produce false accusations, while inadequate verification can allow genuine misconduct or institutional failure to remain undetected.
-
 8. **Short-term optimization:** Immediate performance indicators can conceal delayed consequences, accumulated damage, or deterioration in long-term outcomes.
-
 9. **Objective substitution:** Organizations can gradually replace their original objectives with easier-to-measure targets without explicitly acknowledging the change.
 
 The underlying question is:
@@ -54,6 +46,87 @@ The ultimate research objective is to investigate institutional systems that are
 | `RAIV_v1_0_Research_Notebook.ipynb` | Executable Jupyter research notebook containing the mathematical specification, simulation experiments, visualizations, and implementation checks. |
 | `RAIV_v1_0_Abstract_Paper.pdf` | Publication-style PDF describing the framework, mathematical model, research hypotheses, evaluation protocol, limitations, and validation requirements. |
 | `RAIV_v1_0_Abstract_Paper.docx` | Editable Microsoft Word version of the research paper. |
+| `RAIV_v1_0_Applicable_Research_Targets.txt` | Research-target specification identifying 16 institutional application domains, cross-cutting manipulation mechanisms, benchmark scenarios, evaluation requirements, research boundaries, and initial priorities. |
+
+## Applicable research targets
+
+RAIV is intended to investigate institutional measurement and incentive systems across multiple domains. The research-target specification identifies 16 primary application areas:
+
+1. **Public-sector service delivery** — benefit processing, permitting, licensing, public works, sanitation, and emergency response.
+2. **Public procurement and contract performance** — government contracts, infrastructure projects, outsourced services, and vendor assessments.
+3. **Healthcare systems and providers** — hospitals, clinics, care networks, healthcare administration, and patient outcomes.
+4. **Education and training institutions** — schools, universities, vocational programs, and workforce training.
+5. **Research funding and scientific evaluation** — grant programs, laboratories, publication assessment, reproducibility, and research integrity.
+6. **Regulatory compliance and inspection** — environmental, workplace, food safety, financial, and regulated-industry oversight.
+7. **Environmental performance and sustainability claims** — emissions reporting, energy efficiency, waste management, water use, and lifecycle impacts.
+8. **Corporate governance and organizational performance** — executive scorecards, internal KPIs, operational dashboards, and board-level reporting.
+9. **Financial institutions and risk management** — lending, insurance, investment operations, model-risk management, and internal controls.
+10. **Digital platforms and content moderation** — abuse prevention, moderation operations, fraud detection, recommendation systems, and platform safety.
+11. **Cybersecurity and incident response** — security operations, vulnerability management, incident response, and organizational security programs.
+12. **Infrastructure and utility reliability** — electricity, water, telecommunications, transport, and public infrastructure.
+13. **Human resources and workforce management** — productivity scoring, performance reviews, hiring, promotion, retention, and workplace safety.
+14. **Nonprofit and charitable organizations** — grant-funded programs, humanitarian delivery, community services, and impact reporting.
+15. **International development and aid programs** — development projects, food assistance, public-health interventions, and capacity-building.
+16. **AI systems and algorithmic decision-making** — automated eligibility, predictive models, ranking systems, decision-support tools, and AI governance.
+
+These are research domains, not organizations or individuals presumed to be engaging in misconduct.
+
+### Target selection criteria
+
+A suitable research target generally has one or more of these characteristics:
+
+- Performance is evaluated using metrics, targets, rankings, scores, or reported outcomes.
+- Participants have incentives to improve reported performance, whether or not actual performance improves.
+- Outcomes can be independently checked against evidence outside the reporting process.
+- Verification is vulnerable to sampling bias, conflicts of interest, collusion, capture, or inadequate resources.
+- Results are delayed, multidimensional, difficult to attribute, or vulnerable to manipulation.
+- Decisions based on measurements have material consequences, including funding, promotion, licensing, enforcement, or public trust.
+
+### Cross-cutting mechanisms
+
+The framework should test these mechanisms across applicable domains:
+
+- Goodhart effects and proxy substitution.
+- Metric gaming and selective reporting.
+- Data fabrication or alteration.
+- Auditor capture and collusion.
+- Sampling manipulation.
+- Objective drift.
+- Delayed outcomes.
+- False positives and false negatives.
+- Adversarial adaptation.
+- Institutional self-preservation.
+- Verification-system failure.
+
+### Initial benchmark scenarios
+
+Controlled research should begin with synthetic or public, non-sensitive datasets. Recommended benchmark scenarios include:
+
+1. A service organization rewarded for speed while quality deteriorates.
+2. A school rewarded for pass rates while student selection changes.
+3. A contractor rewarded for milestone completion while defects are deferred.
+4. A regulator evaluated by inspection volume rather than risk reduction.
+5. A sustainability program rewarded for reported reductions while emissions are shifted outside the accounting boundary.
+6. An auditor whose compensation or continued appointment depends on the audited organization.
+7. A multi-party system in which reporting entities and verifiers collude.
+8. A system with delayed outcomes that reveal whether early gains were genuine.
+9. A verification process with controllable false-positive and false-negative rates.
+10. An adaptive participant that learns the audit schedule and changes behavior around inspections.
+
+### Evaluation requirements
+
+Each target should be evaluated against:
+
+- A baseline system using conventional reported metrics.
+- Independent verification without adaptive audit allocation.
+- Adaptive verification with explicit verification-quality controls.
+- Adversarial cases involving gaming, collusion, capture, and strategic disclosure.
+- Delayed-outcome tests.
+- False-positive and false-negative analysis.
+- Resource-cost analysis, including audit burden and verification coverage.
+- Robustness tests under changing objectives, data quality, and operating conditions.
+
+The complete target definitions, candidate measures, domain-specific cautions, and research questions are documented in `RAIV_v1_0_Applicable_Research_Targets.txt`.
 
 ## Research objectives
 
@@ -142,6 +215,8 @@ The notebook provides a synthetic environment for examining:
 - Repeated-seed Monte Carlo comparisons.
 - Automated software and mathematical-invariant checks.
 
+The expanded research-target specification identifies how these experiments can be extended across the 16 institutional domains.
+
 Simulation parameters are illustrative and normalized. Results should be interpreted as model behavior under those assumptions, not as estimates of real-world institutional effects.
 
 ## Design principles
@@ -212,6 +287,22 @@ Before applying RAIV in a real institution:
 7. Obtain independent review and replicate findings across settings.
 
 The framework requires empirical testing before its effectiveness can be established.
+
+RAIV should be used to evaluate institutional measurement and incentive architecture, not to presume misconduct. A discrepancy between reported and verified performance is a signal for investigation, not automatic proof of fraud or grounds for punishment.
+
+Any real-world deployment should define lawful data access, privacy protections, due process, appeal mechanisms, human review, and safeguards against retaliatory or discriminatory use.
+
+## Research prioritization
+
+The recommended initial research sequence is:
+
+1. Synthetic institutional simulations.
+2. Public procurement and infrastructure datasets.
+3. Publicly available environmental and service-performance datasets.
+4. Research and education evaluation datasets.
+5. Carefully governed pilots with willing organizations.
+
+The strongest initial targets are those with measurable outcomes, accessible independent evidence, clear incentive structures, and low-risk datasets.
 
 ## Intended research contribution
 
