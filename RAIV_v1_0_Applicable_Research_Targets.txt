@@ -1,0 +1,160 @@
+RAIV v1.0
+APPLICABLE RESEARCH TARGETS
+Reality-Aligned Incentive and Verification Framework
+
+PURPOSE
+This document identifies institutional systems, organizational processes, and measurable activities that are suitable for evaluating RAIV. The targets are research subjects and application domains—not individuals to punish or organizations presumed to be corrupt.
+
+SELECTION CRITERIA
+A suitable target generally has one or more of the following characteristics:
+- Performance is evaluated using metrics, targets, rankings, scores, or reported outcomes.
+- Participants have incentives to improve reported performance, whether or not real-world performance improves.
+- Outcomes can be independently checked against evidence outside the reporting process.
+- Verification is vulnerable to sampling bias, conflicts of interest, collusion, capture, or inadequate resources.
+- Results are delayed, multidimensional, difficult to attribute, or vulnerable to manipulation.
+- Decisions based on the measurements have material consequences, such as funding, promotion, licensing, enforcement, or public trust.
+
+PRIMARY RESEARCH TARGETS
+
+1. Public-sector service delivery
+   Examples: benefit processing, permitting, licensing, public works, sanitation, emergency response, and municipal service delivery.
+   Research question: Do reported service levels correspond to independently observed quality, accessibility, timeliness, and outcomes?
+   Candidate measures: processing time, error rates, repeat applications, service availability, resolution quality, and independently sampled user outcomes.
+
+2. Public procurement and contract performance
+   Examples: government contracts, infrastructure projects, outsourced services, and vendor performance assessments.
+   Research question: Do compliance reports and milestone claims reflect delivered quality, lifecycle cost, and actual completion?
+   Candidate measures: verified milestones, defect rates, change orders, lifecycle cost, delivery reliability, and independent acceptance tests.
+
+3. Healthcare systems and providers
+   Examples: hospitals, clinics, care networks, and healthcare administration.
+   Research question: Do reported throughput, quality, and efficiency indicators reflect patient outcomes and care quality without encouraging avoidance of complex cases?
+   Candidate measures: risk-adjusted outcomes, readmissions, preventable complications, access, waiting times, continuity of care, and case-mix changes.
+   Caution: Research must account for privacy, clinical context, risk adjustment, and the danger of incentives that discourage care for high-risk patients.
+
+4. Education and training institutions
+   Examples: schools, universities, vocational programs, and workforce-training providers.
+   Research question: Do test scores, completion rates, placement rates, and institutional rankings reflect durable learning and capability?
+   Candidate measures: independently assessed learning, retention, demonstrated skills, later performance, completion quality, and access across student groups.
+   Caution: Avoid reducing educational quality to a single score or creating incentives to exclude students who need additional support.
+
+5. Research funding and scientific evaluation
+   Examples: grant programs, laboratories, research institutions, publication assessment, and publicly funded research portfolios.
+   Research question: Do publication counts, citation metrics, milestone reports, and grant deliverables correspond to reproducible and useful research?
+   Candidate measures: replication results, data and code availability, methodological quality, independent review, research integrity, and downstream usefulness.
+
+6. Regulatory compliance and inspection
+   Examples: environmental compliance, workplace safety, food safety, financial compliance, and regulated-industry inspections.
+   Research question: Do inspection counts, compliance scores, and self-reported controls correspond to actual risk reduction and sustained compliance?
+   Candidate measures: independently verified conditions, repeat violations, incident trends, corrective-action durability, inspection coverage, and false-positive/false-negative rates.
+
+7. Environmental performance and sustainability claims
+   Examples: emissions reporting, energy efficiency, waste management, water use, and corporate sustainability programs.
+   Research question: Do reported environmental improvements correspond to measured physical changes across relevant boundaries and time periods?
+   Candidate measures: independently measured emissions, material flows, energy use, water use, lifecycle impacts, and baseline integrity.
+   Caution: Explicitly test boundary shifting, offset quality, selective disclosure, and displacement of impacts to suppliers or other regions.
+
+8. Corporate governance and organizational performance
+   Examples: executive scorecards, internal performance systems, operational dashboards, and board-level reporting.
+   Research question: Do internal KPIs reward durable organizational performance or short-term appearance, target compliance, and institutional self-preservation?
+   Candidate measures: long-term outcomes, customer retention and resolution quality, operational reliability, workforce stability, control failures, and independently verified results.
+
+9. Financial institutions and risk management
+   Examples: lending, insurance, investment operations, model-risk management, and internal control systems.
+   Research question: Do reported risk, loss, compliance, and performance measures accurately represent exposures and realized outcomes?
+   Candidate measures: calibration, loss experience, stress-test performance, model drift, control effectiveness, and independently validated risk estimates.
+   Caution: Distinguish legitimate uncertainty and market variation from manipulation; protect confidential and regulated data.
+
+10. Digital platforms and content moderation
+    Examples: abuse prevention, moderation operations, fraud detection, recommendation systems, and platform trust-and-safety programs.
+    Research question: Do reported enforcement and safety metrics correspond to actual reductions in harm while controlling for wrongful removals and unaddressed abuse?
+    Candidate measures: audited precision and recall, appeal outcomes, repeat-offender rates, exposure to harmful content, response times, and subgroup error rates.
+
+11. Cybersecurity and incident response
+    Examples: security operations centers, vulnerability management, incident response, and organizational security programs.
+    Research question: Do alert counts, patching rates, audit scores, and compliance attestations reflect actual security posture and resilience?
+    Candidate measures: independently validated control coverage, time to detect and contain, recurrence, exposure windows, recovery performance, and test results.
+
+12. Infrastructure and utility reliability
+    Examples: electricity, water, telecommunications, transport, and public infrastructure operators.
+    Research question: Do reliability and maintenance metrics correspond to service continuity, safety, and asset condition?
+    Candidate measures: independently recorded outages, service quality, maintenance backlog, failure recurrence, asset condition, and restoration performance.
+
+13. Human resources and workforce management
+    Examples: productivity scoring, performance reviews, hiring, promotion, retention, and workplace safety programs.
+    Research question: Do workforce metrics measure meaningful contribution and organizational health, or do they encourage metric gaming, exclusion, and superficial compliance?
+    Candidate measures: work quality, retention, skill development, safety, grievance resolution, review consistency, and independently assessed outcomes.
+    Caution: Avoid invasive monitoring and account for privacy, labor rights, job differences, and unequal access to resources.
+
+14. Nonprofit and charitable organizations
+    Examples: grant-funded programs, humanitarian delivery, community services, and impact reporting.
+    Research question: Do expenditure ratios, beneficiary counts, and impact claims reflect sustained improvements for intended populations?
+    Candidate measures: independently sampled beneficiary outcomes, service quality, durability, coverage, cost per verified outcome, and unintended effects.
+
+15. International development and aid programs
+    Examples: development projects, food assistance, public-health interventions, and capacity-building programs.
+    Research question: Do donor-facing reports correspond to durable local outcomes rather than activity counts or short-term deliverables?
+    Candidate measures: independent field verification, local capacity, outcome persistence, distribution quality, and community-defined measures.
+
+16. AI systems and algorithmic decision-making
+    Examples: automated eligibility systems, predictive models, ranking systems, decision-support tools, and AI governance programs.
+    Research question: Do model performance reports and governance attestations reflect behavior under real operating conditions, distribution shift, and adversarial pressure?
+    Candidate measures: external validation, calibration, subgroup performance, drift, robustness, override patterns, incident rates, and post-deployment outcomes.
+    Caution: Treat model-generated scores as evidence requiring validation, not as ground truth.
+
+CROSS-CUTTING MECHANISMS TO TEST
+Apply these mechanisms across the domains above:
+- Goodhart effects: a measure loses validity when it becomes a target.
+- Proxy substitution: participants optimize the measured proxy instead of the underlying objective.
+- Metric gaming: reported scores improve without corresponding real-world improvement.
+- Selective reporting: unfavorable observations are omitted, delayed, or reclassified.
+- Data fabrication or alteration: evidence is falsified or transformed before evaluation.
+- Auditor capture: verifiers become dependent on the entities they assess.
+- Collusion: multiple participants coordinate to defeat independent checks.
+- Sampling manipulation: inspected cases are unrepresentative or strategically selected.
+- Objective drift: the operational definition of success changes after performance is observed.
+- Delayed outcomes: short-term indicators conflict with later consequences.
+- False positives and false negatives: verification incorrectly flags valid performance or misses failures.
+- Adversarial adaptation: participants change behavior in response to known audit rules.
+- Institutional self-preservation: the organization protects its reputation, authority, or funding at the expense of correcting failures.
+- Verification-system failure: the audit process itself becomes inaccurate, biased, compromised, or gameable.
+
+RECOMMENDED INITIAL BENCHMARKS
+For controlled research, begin with synthetic or public, non-sensitive datasets before evaluating live institutions. Useful benchmark scenarios include:
+1. A service organization rewarded for speed while quality deteriorates.
+2. A school rewarded for pass rates while student selection changes.
+3. A contractor rewarded for milestone completion while defects are deferred.
+4. A regulator evaluated by inspection volume rather than risk reduction.
+5. A sustainability program rewarded for reported reductions while emissions are shifted outside the accounting boundary.
+6. An auditor whose compensation or continued appointment depends on the audited organization.
+7. A multi-party system in which reporting entities and verifiers collude.
+8. A system with delayed outcomes that reveal whether early gains were genuine.
+9. A verification process with controllable false-positive and false-negative rates.
+10. An adaptive participant that learns the audit schedule and changes behavior around inspections.
+
+EVALUATION REQUIREMENTS
+For each target, RAIV should be evaluated against at least:
+- A baseline system using conventional reported metrics.
+- A system with independent verification but no adaptive audit allocation.
+- A system with adaptive verification and explicit verification-quality controls.
+- Adversarial cases involving gaming, collusion, capture, and strategic disclosure.
+- Delayed-outcome tests to detect short-term optimization.
+- False-positive and false-negative analysis.
+- Resource-cost analysis, including audit burden and verification coverage.
+- Robustness tests under changing objectives, data quality, and operating conditions.
+
+RESEARCH BOUNDARIES
+RAIV should be used to evaluate institutional measurement and incentive architecture, not to presume misconduct. A discrepancy between reported and verified performance is a signal for investigation, not automatic proof of fraud or grounds for punishment. Any real-world deployment should define lawful data access, privacy protections, due process, appeal mechanisms, human review, and safeguards against retaliatory or discriminatory use.
+
+PRIORITIZATION
+The strongest initial research targets are those with measurable outcomes, accessible independent evidence, clear incentive structures, and low-risk datasets. A practical sequence is:
+1. Synthetic institutional simulations.
+2. Public procurement and infrastructure datasets.
+3. Publicly available environmental and service-performance datasets.
+4. Research and education evaluation datasets.
+5. Carefully governed pilots with willing organizations.
+
+CORE RESEARCH QUESTION
+How can an institution be designed so that improving its reported performance requires improving its independently verifiable real-world performance—even when participants have incentives and opportunities to manipulate the measurements?
+
+END OF DOCUMENT
