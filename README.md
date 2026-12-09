@@ -1,11 +1,51 @@
 # RAIV v1.0
 ## Reality-Aligned Incentive and Verification Framework
 
-RAIV is a conceptual and computational research framework for studying how institutions can reduce the divergence between reported performance metrics and independently verifiable real-world outcomes.
+RAIV is a conceptual and computational research framework investigating how institutions can be designed to make genuine effectiveness more advantageous than the appearance of effectiveness.
 
-The framework examines the interaction between incentive design, metric gaming, verification quality, adaptive auditing, auditor capture, collusion, delayed outcomes, and multi-dimensional performance requirements.
+The research originates from a fundamental institutional problem: **organizations can become increasingly successful at demonstrating that they are performing well without becoming correspondingly successful at achieving the outcomes they were created to produce.**
 
-**Research status:** RAIV v1.0 is a synthetic computational research prototype. Its model and simulations provide a structured basis for testing hypotheses; they do not establish empirical effectiveness or guarantee that Goodhart effects can be eliminated.
+Performance indicators, reporting systems, organizational incentives, and evaluation mechanisms are intended to measure and encourage effectiveness. However, when institutional rewards and survival become dependent on those measurements, the measurements themselves can become targets of optimization. Consequently, organizations may begin prioritizing favorable indicators, favorable reporting, and the preservation of institutional credibility over independently verifiable results.
+
+RAIV investigates whether this divergence can be reduced through mathematical incentive alignment, independent verification, adversarial resistance, adaptive auditing, and institutional accountability.
+
+The framework examines the interaction between incentive design, metric gaming, verification quality, adaptive auditing, auditor capture, collusion, delayed outcomes, institutional self-preservation, and multi-dimensional performance requirements.
+
+**Research status:** RAIV v1.0 is a synthetic computational research prototype. Its mathematical model and simulations provide a structured basis for testing hypotheses; they do not establish empirical effectiveness or guarantee that Goodhart effects can be eliminated.
+
+## The motivation behind the research
+
+The central motivation for RAIV is the observation that institutional performance and actual institutional effectiveness are not necessarily equivalent.
+
+An institution can satisfy its reporting requirements, achieve its performance targets, maintain favorable evaluations, and demonstrate procedural compliance while failing to deliver the outcomes those measurements are supposed to represent.
+
+This creates several interconnected problems:
+
+1. **Goodhart's Law:** When measurements become targets, participants acquire incentives to optimize the measurements rather than the underlying objectives.
+
+2. **Performative institutional behavior:** Organizations can become better at appearing effective than at producing meaningful results.
+
+3. **Metric manipulation:** Participants can exploit weaknesses in measurement systems to improve reported performance without proportionately improving actual outcomes.
+
+4. **Institutional self-preservation:** Organizations may develop incentives to protect their reputation, authority, funding, or continued existence even when acknowledging deficiencies or correcting failures would better serve their stated objectives.
+
+5. **Measurement capture:** The entities responsible for defining success may also have an interest in controlling how success is measured and reported.
+
+6. **Auditor capture and collusion:** Verification mechanisms can become compromised through conflicts of interest, organizational dependence, coordination, or shared incentives.
+
+7. **False accountability:** Imperfect detection can produce false accusations, while inadequate verification can allow genuine misconduct or institutional failure to remain undetected.
+
+8. **Short-term optimization:** Immediate performance indicators can conceal delayed consequences, accumulated damage, or deterioration in long-term outcomes.
+
+9. **Objective substitution:** Organizations can gradually replace their original objectives with easier-to-measure targets without explicitly acknowledging the change.
+
+The underlying question is:
+
+> How can we construct institutions in which maximizing measured performance also maximizes actual performance, even when participants have incentives to manipulate the measurements?
+
+RAIV approaches this as an architectural and mathematical research problem rather than assuming that better intentions, additional regulations, or more performance indicators will independently resolve it.
+
+The ultimate research objective is to investigate institutional systems that are difficult to deceive, including by their own participants, management structures, auditors, and measurement mechanisms, and that possess the capacity to identify, expose, and correct their own failures.
 
 ## Repository contents
 
@@ -26,37 +66,39 @@ RAIV investigates six principal hypotheses:
 5. Delayed outcome measurement can reveal short-term optimization that immediate proxies fail to expose.
 6. Non-compensable safety floors can prevent strong performance in one dimension from concealing critical failures in another.
 
-These are hypotheses for computational and empirical investigation, not conclusions assumed by the framework.
+These hypotheses collectively investigate whether institutional incentives can be structured so that genuine performance, rather than favorable appearances, becomes the rationally advantageous strategy.
+
+They are hypotheses for computational and empirical investigation, not conclusions assumed by the framework.
 
 ## Mathematical model
 
 Each agent allocates a normalized effort budget between productive effort and metric gaming:
 
-\\[
-P_i + G_i = 1, \\qquad P_i,G_i \\in [0,1].
-\\]
+\[
+P_i + G_i = 1,\qquad P_i,G_i\in[0,1].
+\]
 
 Actual value and the reported proxy are modeled as:
 
-\\[
-W_i = P_i + \\rho G_i, \\qquad M_i = P_i + \\alpha G_i.
-\\]
+\[
+W_i=P_i+\rho G_i,\qquad M_i=P_i+\alpha G_i.
+\]
 
-The canonical metric-vulnerability case is \\(\\alpha > 1 > \\rho\\): gaming increases the reported metric more than it increases actual value.
+The canonical metric-vulnerability case is \(\alpha>1>\rho\): gaming increases the reported metric more than it increases actual value.
 
 The model incorporates proxy reward weight, gaming cost, audit probability, detection sensitivity, auditor capture, sanctions, and agent-specific incentive shocks. Its best-response expression is:
 
-\\[
-G_i^* = \\operatorname{clip}\\left(
-\\frac{b\\Delta + \\epsilon_i - q_i d_i(1-C_i)L}{k}, 0, 1
-\\right),
-\\]
+\[
+G_i^*=\operatorname{clip}\left(
+\frac{b\Delta+\epsilon_i-q_i d_i(1-C_i)L}{k},0,1
+\right),
+\]
 
 where:
 
-\\[
-\\Delta = w(\\alpha-1) - (1-w)(1-\\rho).
-\\]
+\[
+\Delta=w(\alpha-1)-(1-w)(1-\rho).
+\]
 
 This is a stylized model under stated assumptions, not a universal law of institutional behavior. See the notebook and paper for definitions, derivation, and qualifications.
 
@@ -119,6 +161,31 @@ A central design principle is:
 
 This is a guiding principle, not a universal quantitative identity. Its operational meaning depends on domain-specific outcome definitions, evidence quality, and defensible thresholds.
 
+## The institutional self-correction problem
+
+An important extension of the research motivation is the question of whether an institution can reliably identify and correct its own failures.
+
+Traditional performance evaluation often assumes that the evaluating organization has sufficient independence, accurate information, and incentives to report deficiencies honestly.
+
+RAIV treats those assumptions as potential vulnerabilities.
+
+An effective institutional verification architecture must account for the possibility that:
+
+- Management benefits from concealing deficiencies.
+- Auditors become dependent on the organizations they evaluate.
+- Participants coordinate to manipulate reporting.
+- Measurement systems become targets of strategic optimization.
+- Successful short-term indicators conceal long-term deterioration.
+- The definition of success changes to protect existing institutional arrangements.
+
+Consequently, verification itself must be subject to verification.
+
+RAIV therefore considers institutional accountability a structural requirement rather than an optional administrative feature.
+
+The framework distinguishes objective-setting, measurement, verification, adjudication, and enforcement to reduce the concentration of authority and conflicts of interest.
+
+An anomaly should initiate investigation, not automatically establish misconduct or trigger punishment.
+
 ## Limitations
 
 The v1.0 model is intentionally bounded. Among its limitations:
@@ -144,7 +211,19 @@ Before applying RAIV in a real institution:
 6. Measure outcome quality, error rates, participant burden, and operational cost.
 7. Obtain independent review and replicate findings across settings.
 
-Anomaly detection should initiate review rather than automatically establish misconduct or trigger punishment.
+The framework requires empirical testing before its effectiveness can be established.
+
+## Intended research contribution
+
+RAIV is intended to contribute a formal and computational architecture for investigating the relationship between institutional incentives, reported performance, actual outcomes, and independent verification.
+
+Its central proposition is that institutional effectiveness cannot be reliably inferred from institutional reporting alone.
+
+Instead, the architecture of an institution should make it increasingly difficult to benefit from manipulating performance measurements, concealing failures, compromising verification, or substituting favorable appearances for genuine results.
+
+The broader objective is to investigate whether institutions can be designed to remain accountable not only to external evaluators, but also to independently verifiable reality.
+
+RAIV does not claim to eliminate institutional corruption, strategic manipulation, or Goodhart effects. It provides a framework for modeling these vulnerabilities, testing countermeasures, and identifying the conditions under which institutional performance becomes more closely aligned with actual performance.
 
 ## Citation and attribution
 
