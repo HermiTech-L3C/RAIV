@@ -320,6 +320,8 @@ RAIV does not claim to eliminate institutional corruption, strategic manipulatio
 
 When referencing this repository, identify the work as:
 
-**Reality-Aligned Incentive and Verification Framework (RAIV), Version 1.0 — Conceptual and computational research prototype.**
+**HermiTech Holdings LLC. Reality-Aligned Incentive and Verification Framework (RAIV), Version 1.0 — Conceptual and computational research prototype. December 2026.**
 
-No author, institution, publication venue, DOI, or empirical validation claim is specified in these repository materials. Add those details only when they have been formally established.
+RAIV is a working paper by HermiTech Holdings LLC, which is both its author and its institution.
+
+No publication venue, DOI, or empirical validation claim is specified in these repository materials. Add those details only when they have been formally established.
